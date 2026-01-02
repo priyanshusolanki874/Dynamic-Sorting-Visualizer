@@ -51,8 +51,6 @@ async function heapify(arr, n, i) {
 
     // If right child is larger than largest so far
     if (r < n && parseInt(arr[r].style.height) > parseInt(arr[largest].style.height)) { 
-        // arr[r].style.background = 'lightgreen';
-        // arr[largest].style.background = 'cyan'; 
         largest = r;
         swap(arr[largest], arr[r]);
         // arr[l].style.background = '#e43f5a'; 
